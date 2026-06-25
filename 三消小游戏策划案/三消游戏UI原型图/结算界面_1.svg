@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- 由 Microsoft Visio, SVG Export 生成 结算界面_1.svg Page-1 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="8.26772in" height="11.6929in"
+		viewBox="0 0 595.276 841.89" xml:space="preserve" color-interpolation-filters="sRGB" class="st8">
+	<v:documentProperties v:langID="2052" v:metric="true" v:viewMarkup="false">
+		<v:userDefs>
+			<v:ud v:nameU="msvNoAutoConnect" v:val="VT0(1):26"/>
+		</v:userDefs>
+	</v:documentProperties>
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:url(#grad3-4);stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st2 {fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st3 {fill:#000000;font-family:宋体;font-size:1.5em}
+		.st4 {fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st5 {fill:#000000;font-family:宋体;font-size:1.99999em}
+		.st6 {font-size:1em}
+		.st7 {fill:#000000;font-family:宋体;font-size:4.00001em}
+		.st8 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<radialGradient id="grad3-4" cx="0.5" cy="0.5" r="0.73">
+			<stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+			<stop offset="1" stop-color="#b4b4b4" stop-opacity="1"/>
+		</radialGradient>
+	</defs>
+	<g v:mID="4" v:index="1" v:groupContext="backgroundPage">
+		<v:userDefs>
+			<v:ud v:nameU="msvVisioCreated" v:prompt="" v:val="VT0(0):26"/>
+		</v:userDefs>
+		<title>背景-1</title>
+		<v:pageProperties width="8.26772" height="11.6929" v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24"
+				v:shadowOffsetX="8.50394" v:shadowOffsetY="-8.50394"/>
+		<g id="shape3-1" v:mID="3" v:groupContext="shape">
+			<title>中心渐变</title>
+			<v:userDefs>
+				<v:ud v:nameU="Background" v:val="VT0(0):26"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvVisioCreated" v:prompt="" v:val="VT0(0):26"/>
+			</v:userDefs>
+			<rect x="0" y="0" width="595.276" height="841.89" class="st1"/>
+		</g>
+	</g>
+	<g v:mID="0" v:index="2" v:groupContext="foregroundPage">
+		<v:userDefs>
+			<v:ud v:nameU="SpeakerCount" v:prompt="" v:val="VT0(2):26"/>
+		</v:userDefs>
+		<title>页-1</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394"
+				v:shadowOffsetY="-8.50394"/>
+		<v:layer v:name="电气" v:index="0"/>
+		<g id="shape4-5" v:mID="4" v:groupContext="shape" transform="translate(96.8504,-191.339)">
+			<title>圆角矩形</title>
+			<v:userDefs>
+				<v:ud v:nameU="CTypeTopLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CTypeTopRightSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CTypeBotLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CTypeBotRightSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CornerLockHoriz" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CornerLockVert" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CornerLockDiag" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.57414700000913):1"/>
+				<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.57414700000913):1"/>
+				<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0.57414700000913):1"/>
+				<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0.57414700000913):1"/>
+			</v:userDefs>
+			<path d="M41.34 841.89 L372.05 841.89 A41.3379 41.3379 -180 0 0 413.39 800.55 L413.39 415.51 A41.3379 41.3379 -180 0
+						 0 372.05 374.17 L41.34 374.17 A41.3379 41.3379 -180 0 0 -0 415.51 L0 800.55 A41.3379 41.3379 -180 0 0 41.34
+						 841.89 Z" class="st2"/>
+		</g>
+		<g id="shape32-7" v:mID="32" v:groupContext="shape" transform="translate(152.362,-276.378)">
+			<title>圆角矩形.32</title>
+			<desc>再来一局</desc>
+			<v:userDefs>
+				<v:ud v:nameU="CTypeTopLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CTypeTopRightSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CTypeBotLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CTypeBotRightSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CornerLockHoriz" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CornerLockVert" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CornerLockDiag" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="56.6929" cy="820.63" width="113.39" height="42.5197"/>
+			<path d="M11.34 841.89 L102.05 841.89 A11.3384 11.3384 -180 0 0 113.39 830.55 L113.39 810.71 A11.3384 11.3384 -180 0
+						 0 102.05 799.37 L11.34 799.37 A11.3384 11.3384 -180 0 0 0 810.71 L0 830.55 A11.3384 11.3384 -180 0 0 11.34
+						 841.89 Z" class="st2"/>
+			<text x="20.69" y="826.03" class="st3" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>再来一局</text>		</g>
+		<g id="shape34-10" v:mID="34" v:groupContext="shape" transform="translate(340.157,-276.378)">
+			<title>圆角矩形.34</title>
+			<desc>返回主页</desc>
+			<v:userDefs>
+				<v:ud v:nameU="CTypeTopLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CTypeTopRightSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CTypeBotLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CTypeBotRightSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CornerLockHoriz" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CornerLockVert" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CornerLockDiag" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="56.6929" cy="820.63" width="113.39" height="42.5197"/>
+			<path d="M11.34 841.89 L102.05 841.89 A11.3384 11.3384 -180 0 0 113.39 830.55 L113.39 810.71 A11.3384 11.3384 -180 0
+						 0 102.05 799.37 L11.34 799.37 A11.3384 11.3384 -180 0 0 0 810.71 L0 830.55 A11.3384 11.3384 -180 0 0 11.34
+						 841.89 Z" class="st2"/>
+			<text x="20.69" y="826.03" class="st3" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>返回主页</text>		</g>
+		<g id="shape37-13" v:mID="37" v:groupContext="shape" transform="translate(185.197,-467.717)">
+			<title>圆角矩形.37</title>
+			<v:userDefs>
+				<v:ud v:nameU="CTypeTopLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CTypeTopRightSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CTypeBotLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CTypeBotRightSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CornerLockHoriz" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CornerLockVert" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CornerLockDiag" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.3287401469888):1"/>
+				<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.3287401469888):1"/>
+				<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0.3287401469888):1"/>
+				<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0.3287401469888):1"/>
+			</v:userDefs>
+			<path d="M23.67 841.89 L213.02 841.89 A23.6689 23.6689 -180 0 0 236.69 818.22 L236.69 780.52 A23.6689 23.6689 -180 0
+						 0 213.02 756.85 L23.67 756.85 A23.6689 23.6689 -180 0 0 0 780.52 L0 818.22 A23.6689 23.6689 -180 0 0 23.67
+						 841.89 Z" class="st2"/>
+		</g>
+		<g id="shape35-15" v:mID="35" v:groupContext="shape" transform="translate(197.244,-471.402)">
+			<title>工作表.35</title>
+			<desc>得分 1234567</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="106.299" cy="801.213" width="212.6" height="81.3543"/>
+			<rect x="0" y="760.535" width="212.598" height="81.3543" class="st4"/>
+			<text x="82.3" y="794.01" class="st5" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>得分<v:newlineChar/><tspan
+						x="64.3" dy="1.2em" class="st6">1234567</tspan></text>		</g>
+		<g id="shape38-19" v:mID="38" v:groupContext="shape" transform="translate(185.197,-382.677)">
+			<title>圆角矩形.38</title>
+			<desc>最高Combo数 1234</desc>
+			<v:userDefs>
+				<v:ud v:nameU="CTypeTopLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CTypeTopRightSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CTypeBotLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CTypeBotRightSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CornerLockHoriz" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CornerLockVert" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CornerLockDiag" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.3287401469888):1"/>
+				<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.3287401469888):1"/>
+				<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0.3287401469888):1"/>
+				<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0.3287401469888):1"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="118.346" cy="799.37" width="236.7" height="85.0394"/>
+			<path d="M23.67 841.89 L213.02 841.89 A23.6689 23.6689 -180 0 0 236.69 818.22 L236.69 780.52 A23.6689 23.6689 -180 0
+						 0 213.02 756.85 L23.67 756.85 A23.6689 23.6689 -180 0 0 0 780.52 L0 818.22 A23.6689 23.6689 -180 0 0 23.67
+						 841.89 Z" class="st2"/>
+			<text x="52.35" y="792.17" class="st5" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>最高Combo数<v:newlineChar/><tspan
+						x="94.35" dy="1.2em" class="st6">1234</tspan></text>		</g>
+		<g id="shape39-23" v:mID="39" v:groupContext="shape" transform="translate(173.48,-577.701)">
+			<title>工作表.39</title>
+			<desc>游戏结束</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="128.693" cy="801.213" width="257.39" height="81.3543"/>
+			<rect x="0" y="760.535" width="257.386" height="81.3543" class="st4"/>
+			<text x="32.69" y="815.61" class="st7" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>游戏结束</text>		</g>
+	</g>
+</svg>
